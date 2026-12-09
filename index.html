@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050404">
+  <title>Portrait in Particles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+  <div class="halo" aria-hidden="true"></div>
+
+  <canvas id="gl" role="img" aria-label="Portrait of a smiling woman at the beach, drawn with interactive particles"></canvas>
+
+  <div class="vignette" aria-hidden="true"></div>
+
+  <p class="hint-gather" aria-live="polite"><span class="k-desk">Click</span><span class="k-touch">Tap</span> anywhere to reveal</p>
+
+  <footer class="hud">
+    <p class="hint">
+      <span><span class="k-desk">Click</span><span class="k-touch">Tap</span></span>
+      <i></i>
+      <span>Hold</span>
+    </p>
+
+    <div class="dock" role="toolbar" aria-label="Portrait controls">
+      <button class="ib" id="scatterBtn" type="button" aria-pressed="true" aria-label="Gather portrait" title="Dissolve / gather (S)">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+          <circle cx="6" cy="12" r="2.2"/><circle cx="12.5" cy="7" r="1.6"/><circle cx="13" cy="15.5" r="1.8"/>
+          <circle cx="18.5" cy="10.5" r="1.1"/><circle cx="19.5" cy="17" r=".9"/><circle cx="17" cy="4.5" r=".8"/>
+        </svg>
+      </button>
+    </div>
+  </footer>
+
+  <div class="loader" aria-hidden="true"><i></i><i></i><i></i></div>
+
+  <script src="portrait-data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
